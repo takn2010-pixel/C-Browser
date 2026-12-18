@@ -1818,7 +1818,7 @@ static void show_credits_dialog(GtkWidget *parent) {
         "\n"
         "ご協力いただいたすべての開発者に感謝します。\n"
         "\n"
-        "詳細なライセンス全文は、各プロジェクトのリポジトリを\n"
+        "詳細なライセンス全文は、同梱の Thirdparty_program_license フォルダを\n"
         "ご参照ください。\n";
 
     GtkTextBuffer *buffer = gtk_text_view_get_buffer(GTK_TEXT_VIEW(text_view));
